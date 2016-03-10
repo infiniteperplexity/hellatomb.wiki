@@ -11,33 +11,29 @@
 
 # What’s next:
 
+Scarcity and conflict.  So far there are no hostile monsters and no real constraints on resources.  Some ideas:
 
-*  Scarcity and conflict.  So far there are no hostile monsters and no real constraints on resources.  Some ideas:
+* Wandering monsters that attack.
 
-* * Wandering monsters that attack.
+* Waves of monsters that attack.
 
-*         o Waves of monsters that attack.
+* Zombies have limited lifespan (i.e. they rot.)
 
-*         o Zombies have limited lifespan (i.e. they rot.)
+* Maximum number of zombies that can be controlled at once, or risk of rebellion when controlling too many zombies.
 
-*         o Maximum number of zombies that can be controlled at once, or risk of rebellion when controlling too many zombies.
-
-*         o Tasks have prerequisite ingredients – rocks for walls, wood for doors, et cetera.
-
-
-*     - Overlay windows, once I figure out the CSS layout issues:
-
-*         o Detailed view of individual minions.
-
-*         o List of stockpiled items.
-
-*         o Lists of assigned jobs.
-
-What’s worrying:
+* Tasks have prerequisite ingredients – rocks for walls, wood for doors, et cetera.
 
 
-    - Various performance issues you don’t care about, mostly relating to saving and restoring games.
+Overlay windows, once I figure out the CSS layout issues:
 
-    - I’m not at all happy with the way lighting currently works, per the day-night cycle.  And because the rules for displaying color are already somewhat “overloaded”, I’m concerned as to whether adding another layer of logic on top of that might make things less clear.
+* Detailed view of individual minions.
 
-    - Some day I’ll presumably have to migrate this to a client-server architecture.
+* Lists of stockpiled items.
+
+* Lists of assigned jobs.
+
+# What’s worrying:
+
+* Various performance issues you don’t care about, mostly relating to saving and restoring games.
+* I’m not at all happy with the way lighting currently works, per the day-night cycle.  And because the rules for displaying color are already somewhat “overloaded”, I’m concerned as to whether adding another layer of logic on top of that might make things less clear.
+* Some day I’ll presumably have to migrate this to a client-server architecture.
