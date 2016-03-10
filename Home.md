@@ -12,9 +12,9 @@
 # What’s next:
 
 
-    *  Scarcity and conflict.  So far there are no hostile monsters and no real constraints on resources.  Some ideas:
+*  Scarcity and conflict.  So far there are no hostile monsters and no real constraints on resources.  Some ideas:
 
-*       Wandering monsters that attack.
+* * Wandering monsters that attack.
 
 *         o Waves of monsters that attack.
 
